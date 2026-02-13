@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>OGV Opportunities</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>OGV Opportunities</h1>
+
+<div class="top-bar">
+  <select id="searchInput">
+    <option value="">جميع المجالات</option>
+    <option value="هندسة">هندسة</option>
+    <option value="طب">طب</option>
+    <option value="تدريس">تدريس</option>
+    <option value="رياضة">رياضة</option>
+    <option value="فن">فن</option>
+    <option value="ماركتنج">ماركتنج</option>
+    <option value="رسم">رسم</option>
+    <option value="برمجة">برمجة</option>
+    <option value="أخرى">أخرى</option>
+  </select>
+</div>
+
+<div class="form">
+  <h2>Add Opportunity</h2>
+  <input type="text" id="country" placeholder="Country">
+  <select id="field" required>
+    <option value="">اختر مجال</option>
+    <option value="هندسة">هندسة</option>
+    <option value="طب">طب</option>
+    <option value="تدريس">تدريس</option>
+    <option value="رياضة">رياضة</option>
+    <option value="فن">فن</option>
+    <option value="ماركتنج">ماركتنج</option>
+    <option value="رسم">رسم</option>
+    <option value="برمجة">برمجة</option>
+    <option value="أخرى">أخرى</option>
+  </select>
+  <input type="text" id="name" placeholder="Opportunity Name">
+  <input type="text" id="link" placeholder="Opportunity Link">
+  <button id="addBtn">Add</button>
+</div>
+
+<div id="grid" class="grid"></div>
+
+<script type="module" src="firebase.js"></script>
+<script type="module" src="script.js"></script>
+
+</body>
+</html>
